@@ -1,0 +1,23 @@
+repos:
+  # Black - Code Formatter
+  - repo: https://github.com/psf/black
+    rev: 23.9.1
+    hooks:
+      - id: black
+
+  # isort - Import Sorting
+  - repo: https://github.com/PyCQA/isort
+    rev: 5.12.0
+    hooks:
+      - id: isort
+
+  # Flake8 - Linting (with camelCase via pep8-naming)
+  - repo: local
+    hooks:
+      - id: flake8
+        name: flake8
+        entry: flake8
+        language: python
+        types: [python]
+        args: ["--config=D:\\Capstone\\Backend\\smart_urban_civic_issue_reporting\\.flake8"]
+        additional_dependencies: [pep8-naming]

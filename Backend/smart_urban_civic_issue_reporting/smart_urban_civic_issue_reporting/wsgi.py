@@ -11,6 +11,8 @@ import os
 
 from django.core.wsgi import get_wsgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'smart_urban_civic_issue_reporting.settings')
+os.environ.setdefault(
+    "DJANGO_SETTINGS_MODULE", "smart_urban_civic_issue_reporting.settings"
+)
 
 application = get_wsgi_application()
