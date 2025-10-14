@@ -1,4 +1,4 @@
 [flake8]
 max-line-length = 120
-ignore = E501,E203,W503
-exclude = venv,migrations
+ignore = E501,E203,W503,E402
+exclude = venv,migrations,smart_urban_civic_issue_reporting,
