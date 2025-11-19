@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "smart-civic-issue-report-ae6c0",
+  "private_key_id": "3e93998bc0c29e9c86ca96309c62f5a6e2dee34a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCdHne17H0zyTPg\nIV/Ck7sROfOPmMprP/p/rlsppwng8/IY5arytrst9Jb0yHVpxhMku+eUDCoR81pI\nvibPP18YllMs7yxRUv6lLib1bGB93aFpuIeosZxwhswQQBrG4uK725rU8rx6Z1Ke\n85/QjevYSOIbkg+9qd7Z4KPLW1pQpUcDYFbASJbeQntuwdUQI7WqW+QNR+wXtZUM\nESDCugl2T4etbFm233kg4dg5AIcOdFWLUDPji/1HXoACWYjcgtDs/ApptuiEN+pi\niEkDpWz/AebkKy8BXQVG4qs48XXf461wkmUqgXTIfTdsiijKPxOVXsEsq7w4Vudk\ne64gdrgJAgMBAAECggEABbgr4BR5bkl/DkPzahrZ7sOZnnrlC3MVxFDC2B5Q2Wkn\n6/NtqKOG5s0GMxJFAT0I9LJeY2DvUHNNBbmI93cKwtNeDb8FxvlqyZ/czTGicD0s\nI1697sx1sbxGcLpUqd7CeteAqGB5r0mpk/MHDfQh8gqdKHxwVEAlxkVLe8XvNgua\nOsYasfAuv3wWax0dm+ARACxlycoQRInBRe43ISzTAsPo2fWDpPj2Vt0/WXWMDbq/\n9klBCAbsFf+AzJnJg/W20jv1HUVU+2arCEYou3vdo6/vC1r/vqWYeI2uADUkjCey\nCg1cHYHKRb4MjwMZRdeiM0MYotptVizl7aSDv2jiDQKBgQDQ5sLlwy46jqkrGnga\nXi7G9/ox5x66jm22PaZ43XubmvTCRciXHr3SR4x/ztsoW/R4BC+5+/WALPp08Qii\npbZxhv5ViAuDfJIIG7PTAstHbJ71W2Sh+zg+tDJefpkcwZD7ogcT4ywDUPsfJyWq\ne4MC0VJgqmphZsTgY7cuDt7wFwKBgQDAivZ99+TP4Y4FaDCdAfizlJQ0wg8TbPL5\nfPQcPxnaY4lP6s1CWGWv4aPxbk5p5ivXQ63EIZxFa0XyhNLDwnzz6uW0LWqgE+IA\nSxDf2MxKdkguYePMn7MyJpP7i0HpTszKKCy5z3s9OPL8XVK4p0X8o5LqcK+TMp9t\n/vek4iGM3wKBgQDEo5NuJ+3KHSPMeRv45hLuI9qVQtNAFHXdh+a9+u4xqQkgHgQV\njFBuMf9lB1hwgy56EqbCURPk1XHkxka0o3w7HTEnXepImOf1Te5VgFnNH8f5eVAe\n0ZU+IO0Q2eZSlTpeQ0SaScrSTFY2Gulvste9vT/n0kJU8SH9fp+dcU4VfQKBgQC8\nbIGSfvCtuzbn9bF1RUOkQifThYGJahpRq0WdCud6/+OVkNu0LJu+xltQ3rjgC78l\nl3bKtHWgvb0i+3bi2ka70UlfzP5Gj46g6NUnqpsp150FvwhV7IdJ8dTp2rry3gmt\nYCl84R3iqQOpko5sZE4qUc1pnkNEEstQsq6Y7i8VEwKBgQDQgZO6q7PZU74LmtU6\n+1L6SM9Luu26VK0jKqUJLy0xvEzjSm7hj/6nzXnZu8t4I3bCyooLG1PFsRTMYkeW\npH5hAaoPIBxYpz6k7Jypqfh6x8pnvIOt2fIjbmwLra5FbeNVMIkN9u7UcUWHxBM9\nFwFfQW2BNFmWQKrmZ9XVeUDTRw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@smart-civic-issue-report-ae6c0.iam.gserviceaccount.com",
+  "client_id": "115064600355246869669",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40smart-civic-issue-report-ae6c0.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
