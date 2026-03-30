@@ -1,0 +1,7 @@
+org\example\Main.class
+org\example\DTO\TimerInitDTO.class
+org\example\DTO\TurnSwitchDTO.class
+org\example\DTO\UserRegistrationEvent.class
+org\example\DTO\UserResponse.class
+org\example\DTO\MatchFoundEvent.class
+org\example\DTO\GameType.class
