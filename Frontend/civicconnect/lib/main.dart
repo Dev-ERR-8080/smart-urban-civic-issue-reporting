@@ -1,5 +1,5 @@
 // import 'package:flutter/material.dart';
-// import 'pages/loginPage.dart';
+// import 'pages/login_screen.dart';
 //
 // void main() {
 //   runApp(const MyApp());
@@ -125,17 +125,31 @@
 
 // lib/main.dart
 
+import 'package:civicconnect/pages/citizen_dashboard.dart';
+import 'package:civicconnect/pages/login_screen.dart';
+import 'package:civicconnect/pages/report_issue_screen.dart';
+import 'package:civicconnect/pages/worker_dashboard.dart';
+import 'package:civicconnect/pages/worker_issue_detail.dart';
+import 'package:civicconnect/providers/auth_provider.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'firebase_options.dart';
-import 'pages/test.dart'; // <--- IMPORT YOUR NEW FILE
+
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
-  runApp(const MyApp());
+  runApp(
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => AuthProvider()),
+      ],
+      child: MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -144,9 +158,20 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Smart Civic App',
-      theme: ThemeData(primarySwatch: Colors.blue),
-      home: const LoginScreen(), // <--- USE THE LOGIN SCREEN
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(fontFamily: 'Inter'), // Use a clean font like Inter or Roboto
+      home: Consumer<AuthProvider>(
+        builder: (ctx, auth, _) => auth.isAuthenticated
+            ? CitizenDashboard()
+            : LoginScreen(),
+      ),
+      routes: {
+        '/report': (ctx) => ReportIssueScreen(),
+        '/worker-dashboard': (ctx) => WorkerDashboard(),
+        '/citizen-dashboard': (ctx) => CitizenDashboard(),
+        '/worker-issue-detail': (ctx) => WorkerIssueDetails(),
+
+      },
     );
   }
 }

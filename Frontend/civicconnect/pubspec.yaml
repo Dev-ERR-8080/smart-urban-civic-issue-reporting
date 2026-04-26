@@ -31,13 +31,21 @@ dependencies:
   flutter:
     sdk: flutter
 
+  http: ^1.2.0           # For calling your Spring Boot API
+  image_picker: ^1.0.7   # To capture photos from the camera
+  geolocator: ^11.0.0    # To grab the current GPS coordinates
+  provider: ^6.1.2       # For managing app state
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   firebase_core: ^3.6.0
   firebase_auth: ^5.3.1
   google_sign_in: ^6.2.1
-  http: ^1.1.2
+  shared_preferences: ^2.2.2 # Saves the JWT token on the phone memory
+  flutter_animate: ^4.5.0      # For smooth, chained animations
+  cached_network_image: ^3.3.1 # To load Unsplash images smoothly
+  google_fonts: ^6.2.1         # Designer-grade typography (Inter/Poppins)
+  carousel_slider: ^5.0.0
 
 dev_dependencies:
   flutter_test:

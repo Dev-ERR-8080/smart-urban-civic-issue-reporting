@@ -43,4 +43,22 @@ public class RabbitMQConfig {
 //        template.setMessageConverter(messageConverter);
 //        return template;
 //    }
+
+    @Bean
+    public TopicExchange authorityExchange() {
+        return new TopicExchange("authority.register.exchange");
+    }
+
+    @Bean
+    public Queue authorityQueue() {
+        return new Queue("authority.register.queue", true);
+    }
+
+    @Bean
+    public Binding authorityBinding() {
+        return BindingBuilder
+                .bind(authorityQueue())
+                .to(authorityExchange())
+                .with("authority.register");
+    }
 }
