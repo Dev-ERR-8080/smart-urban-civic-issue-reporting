@@ -28,7 +28,7 @@ public class UserPrincipal implements UserDetails {
 
     public Long getUserId(){ return user.getId();}
 
-    public String getUserRole(){ return user.getRole(); }
+    public Role getUserRole(){ return user.getRole(); }
 
     public String getUserEmailId() { return user.getEmail(); }
 

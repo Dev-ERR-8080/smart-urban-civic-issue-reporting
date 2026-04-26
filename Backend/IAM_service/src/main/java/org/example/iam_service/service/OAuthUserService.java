@@ -2,6 +2,7 @@ package org.example.iam_service.service;
 
 import org.example.DTO.UserRegistrationEvent;
 import org.example.iam_service.config.RabbitMQConfig;
+import org.example.iam_service.model.Role;
 import org.example.iam_service.model.User;
 import org.example.iam_service.repository.UserRepository;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
@@ -27,7 +28,7 @@ public class OAuthUserService {
                     User user = new User();
                     user.setEmail(email);
                     user.setPassword(passwordEncoder.encode("OAUTH_USER"));
-                    user.setRole("USER");
+                    user.setRole(Role.CITIZEN);
                     user.setProvider("GOOGLE");
 
 

@@ -24,7 +24,8 @@ public class User implements UserDetails {
     @Column(nullable = false)
     private String password;
 
-    private String role; // e.g., "ROLE_USER"
+    @Enumerated(EnumType.STRING)
+    private Role role; // e.g., "ROLE_USER"
 
     // OAuth2 specific fields
     private String provider; // "google", "github", or "local"
