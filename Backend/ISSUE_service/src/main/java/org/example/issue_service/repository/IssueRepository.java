@@ -24,7 +24,7 @@ public interface IssueRepository extends MongoRepository<Issue, String> {
 
     List<Issue> findByStatusAndDeadlineBefore(IssueStatus status, LocalDateTime now);
 
-    Long countByReporterIdAndStatus(Long reporterId, IssueStatus status);
+    Long countByReporterIdAndStatusIn(Long reporterId, List<IssueStatus> status);
 
     List<Issue> findByReporterIdOrderByCreatedAtDesc(Long reporterId);
 
