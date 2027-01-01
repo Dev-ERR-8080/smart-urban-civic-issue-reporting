@@ -12,7 +12,10 @@ import java.util.List;
 @NoArgsConstructor
 public class UserDashboardResponse {
 
+    private long reportedCount;
+    private long duplicatesCount;
     private long pendingCount;
+    private long delayedCount;
     private long resolvedCount;
     private List<Issue> issues;
 }

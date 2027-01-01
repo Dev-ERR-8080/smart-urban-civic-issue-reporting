@@ -158,19 +158,31 @@ public class IssueService {
 
     public UserDashboardResponse getUserDashboard(Long userId) {
 
-        long pending = issueRepository.countByReporterIdAndStatus(
-                userId, IssueStatus.ASSIGNED
+        long pending = issueRepository.countByReporterIdAndStatusIn(
+                userId, List.of(IssueStatus.ASSIGNED,IssueStatus.COMPLETION_PENDING, IssueStatus.IN_PROGRESS)
         );
 
-        long resolved = issueRepository.countByReporterIdAndStatus(
-                userId, IssueStatus.RESOLVED
-
+        long reported = issueRepository.countByReporterIdAndStatusIn(
+                userId, List.of(IssueStatus.CREATED,IssueStatus.AI_VERIFIED)
         );
-        System.out.println(userId);
+
+        long delayed = issueRepository.countByReporterIdAndStatusIn(
+                userId, List.of(IssueStatus.ESCALATED)
+        );
+
+        long duplicates = issueRepository.countByReporterIdAndStatusIn(
+                userId, List.of(IssueStatus.DUPLICATE)
+        );
+
+        long resolved = issueRepository.countByReporterIdAndStatusIn(
+                userId, List.of(IssueStatus.RESOLVED)
+        );
+
+//        System.out.println(userId);
         List<Issue> issues = issueRepository
                 .findByReporterIdOrderByCreatedAtDesc(userId);
 
-        return new UserDashboardResponse(pending, resolved, issues);
+        return new UserDashboardResponse(reported, duplicates, pending, delayed, resolved, issues);
     }
 
     public WorkerStartResponse startWork(String issueId, WorkerStartRequest request) {
